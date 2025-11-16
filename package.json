@@ -1,12 +1,8 @@
 {
-  "name": "staya",
-  "version": "1.0.0",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "description": ""
+    "devDependencies": {
+        "@shelex/cypress-allure-plugin": "2.19.1",
+        "@cypress/grep": "3.1.0",
+        "cypress": "12.6.0",
+        "cypress-terminal-report": "5.0.2"
+    }
 }

@@ -5,8 +5,8 @@ export class BasePage {
         this.base = locators;
     }
 
-    get inpytFrom() {
-        return cy.get(this.base.inpyt_From);
+    get inputField() {
+        return cy.get(this.base.input_Field);
     }
     /**
      * Метод для ввода тета в поле 
@@ -15,8 +15,8 @@ export class BasePage {
      */
 
 
-    typeInFrom(index, text) {
-        this.inputField.eg(index).scrollIntoView().clear().type(text)
+    typeInField(index, text) {
+        this.inputField.eq(index).scrollIntoView().clear().type(text)
     }
 
     /**

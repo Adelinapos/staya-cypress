@@ -1,10 +1,11 @@
 {
     "locators": {
-        "inpyt_Field": ".data-v-59e82036 > inpyt",
+        "input_Field": "input.field",
         "error_text": ".error-label",
         
         "authorization": {
-            "btn_enter": ".auth-form__submit s-button s-button_theme-red"
+            "btn_enter": "button.auth-form__submit"
         }
     }
 }
+
